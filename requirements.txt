@@ -3,3 +3,7 @@ datasets
 huggingface_hub
 tokenizers
 accelerate
+matplotlib
+librosa
+torchaudio
+pydub
